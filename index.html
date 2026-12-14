@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kit Férias Sem Tela | Turma Sem Tela</title>
+<meta name="description" content="120 atividades imprimíveis + 40 de bônus para crianças de 4 a 8 anos brincarem longe das telas.">
+<style>
+  :root{
+    --coral:#ff6b5e; --coral-dark:#e04a3e; --teal:#0e9594; --teal-dark:#0b7473;
+    --sun:#ffc53d; --cream:#fff8ec; --ink:#263238; --muted:#5b6b72; --card:#ffffff;
+    --radius:20px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;font-size:17px}
+  .wrap{max-width:760px;margin:0 auto;padding:0 18px 56px}
+  .draft{background:var(--ink);color:#fff;text-align:center;padding:10px 14px;font-size:14px;font-weight:700;letter-spacing:.04em}
+  .draft span{color:var(--sun)}
+  header.hero{text-align:center;padding:40px 0 8px}
+  .badge{display:inline-block;background:#ffe9e6;color:var(--coral-dark);font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px;margin-bottom:16px}
+  h1{font-size:clamp(30px,7vw,46px);line-height:1.12;font-weight:800}
+  h1 .hl{color:var(--teal)}
+  .sub{font-size:clamp(17px,4.4vw,20px);color:var(--muted);margin:16px auto 0;max-width:560px}
+  .price-hero{margin:26px 0 6px;font-size:15px;color:var(--muted)}
+  .price-hero strong{display:block;font-size:44px;color:var(--ink);line-height:1.1}
+  .price-hero small{font-size:14px}
+  .cta{display:block;width:100%;max-width:480px;margin:14px auto 0;background:var(--coral);color:#fff;border:none;border-radius:16px;padding:18px 20px;font-size:19px;font-weight:800;cursor:not-allowed;opacity:.75;box-shadow:0 8px 20px rgba(255,107,94,.35)}
+  .cta-note{text-align:center;font-size:13.5px;color:var(--coral-dark);font-weight:700;margin-top:10px}
+  .trust{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}
+  .trust li{list-style:none;background:#e6f4f4;color:var(--teal-dark);font-size:13.5px;font-weight:700;padding:7px 13px;border-radius:999px}
+  section{margin-top:48px}
+  h2{font-size:clamp(24px,6vw,32px);font-weight:800;text-align:center;line-height:1.2}
+  .lead{text-align:center;color:var(--muted);margin:10px auto 0;max-width:540px}
+  .previews{display:grid;grid-template-columns:1fr;gap:16px;margin-top:26px}
+  @media(min-width:620px){.previews{grid-template-columns:repeat(3,1fr)}}
+  .sheet{background:var(--card);border-radius:var(--radius);padding:16px;box-shadow:0 6px 24px rgba(38,50,56,.08);border:2px solid #f3e9d2}
+  .sheet svg{width:100%;height:auto;display:block}
+  .sheet p{text-align:center;font-weight:700;margin-top:12px;font-size:15px}
+  .caption{text-align:center;font-size:13px;color:var(--muted);margin-top:12px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+  @media(min-width:620px){.grid{grid-template-columns:repeat(4,1fr)}}
+  .tile{background:var(--card);border-radius:16px;padding:18px 12px;text-align:center;box-shadow:0 4px 16px rgba(38,50,56,.06)}
+  .tile .ic{width:44px;height:44px;margin:0 auto 10px;border-radius:12px;display:flex;align-items:center;justify-content:center}
+  .tile b{display:block;font-size:15px;line-height:1.3}
+  .tile span{font-size:13px;color:var(--muted)}
+  .ages{display:grid;grid-template-columns:1fr;gap:12px;margin-top:20px}
+  @media(min-width:620px){.ages{grid-template-columns:repeat(3,1fr)}}
+  .age{border-radius:var(--radius);padding:20px;text-align:center}
+  .age b{font-size:22px;display:block}
+  .age span{font-size:14.5px;color:var(--muted)}
+  .a1{background:#ffe9e6}.a2{background:#fff3d6}.a3{background:#e6f4f4}
+  .extras{display:grid;grid-template-columns:1fr;gap:12px;margin-top:12px}
+  @media(min-width:620px){.extras{grid-template-columns:1fr 1fr}}
+  .extra{background:var(--card);border:2px dashed #e8dcc0;border-radius:var(--radius);padding:18px}
+  .extra b{display:block;margin-bottom:4px}
+  .extra p{font-size:14.5px;color:var(--muted)}
+  .who{background:var(--card);border-radius:var(--radius);padding:24px;box-shadow:0 6px 24px rgba(38,50,56,.07);margin-top:26px}
+  .who li{list-style:none;padding:9px 0 9px 34px;position:relative}
+  .who li::before{content:"✓";position:absolute;left:0;top:7px;width:24px;height:24px;border-radius:50%;background:var(--teal);color:#fff;font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center}
+  .steps{display:grid;grid-template-columns:1fr;gap:14px;margin-top:26px}
+  @media(min-width:620px){.steps{grid-template-columns:repeat(3,1fr)}}
+  .step{background:var(--card);border-radius:var(--radius);padding:22px;text-align:center;box-shadow:0 4px 16px rgba(38,50,56,.06)}
+  .step .n{width:40px;height:40px;margin:0 auto 12px;border-radius:50%;background:var(--sun);font-weight:800;font-size:19px;display:flex;align-items:center;justify-content:center}
+  .step b{display:block;margin-bottom:6px}
+  .step p{font-size:14.5px;color:var(--muted)}
+  .benefits{display:grid;grid-template-columns:1fr;gap:12px;margin-top:26px}
+  @media(min-width:620px){.benefits{grid-template-columns:1fr 1fr}}
+  .benefit{background:var(--card);border-radius:16px;padding:20px;box-shadow:0 4px 16px rgba(38,50,56,.06)}
+  .benefit b{display:block;margin-bottom:5px}
+  .benefit p{font-size:14.5px;color:var(--muted)}
+  .offer{background:linear-gradient(160deg,#0e9594,#0b7473);color:#fff;border-radius:26px;padding:34px 24px;text-align:center;margin-top:26px}
+  .offer h2{color:#fff}
+  .offer .big{font-size:52px;font-weight:800;line-height:1.1;margin:14px 0 4px}
+  .offer p{color:#d9f2f1;max-width:480px;margin:0 auto}
+  .offer ul{list-style:none;margin:20px auto 4px;max-width:420px;text-align:left}
+  .offer li{padding:6px 0 6px 30px;position:relative}
+  .offer li::before{content:"✓";position:absolute;left:0;font-weight:800;color:var(--sun)}
+  .offer .cta{background:var(--sun);color:var(--ink);box-shadow:0 8px 20px rgba(0,0,0,.25)}
+  .offer .cta-note{color:#ffe9a8}
+  .guarantee{margin-top:22px;background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.4);border-radius:16px;padding:16px;font-size:15px}
+  .faq{margin-top:26px;display:grid;gap:10px}
+  details{background:var(--card);border-radius:16px;padding:4px 20px;box-shadow:0 4px 14px rgba(38,50,56,.05)}
+  summary{font-weight:700;padding:15px 0;cursor:pointer;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";float:right;color:var(--teal);font-size:22px;line-height:1}
+  details[open] summary::after{content:"–"}
+  details p{padding:0 0 16px;color:var(--muted);font-size:15px}
+  footer{margin-top:52px;border-top:2px solid #f0e4c8;padding-top:24px;text-align:center;font-size:13.5px;color:var(--muted)}
+  footer p{margin:6px 0}
+</style>
+</head>
+<body>
+<div class="draft">RASCUNHO — <span>aguardando aprovação</span> · checkout ainda não ativo</div>
+<div class="wrap">
+
+  <header class="hero">
+    <span class="badge">Turma Sem Tela · Kit Férias Sem Tela · 4 a 8 anos</span>
+    <h1>Férias sem criança grudada no <span class="hl">celular</span></h1>
+    <p class="sub">120 atividades imprimíveis + 40 de bônus para seu filho brincar, pensar e criar longe das telas — é só imprimir em casa, quantas vezes quiser.</p>
+    <div class="price-hero">por apenas<strong>R$ 19,90</strong><small>pagamento único · produto digital em PDF</small></div>
+    <button class="cta" disabled aria-disabled="true">Quero o Kit Férias Sem Tela — R$ 19,90</button>
+    <p class="cta-note">Botão de compra — ativar após aprovação do checkout</p>
+    <ul class="trust">
+      <li>120 + 40 bônus em PDF</li>
+      <li>Organizado por idade</li>
+      <li>Com gabarito</li>
+      <li>Imprime quantas vezes quiser</li>
+    </ul>
+  </header>
+
+  <section aria-label="Prévia das atividades">
+    <h2>Um gostinho do que vem dentro</h2>
+    <div class="previews">
+      <div class="sheet">
+        <svg viewBox="0 0 200 160" role="img" aria-label="Ilustração de labirinto">
+          <rect x="10" y="10" width="180" height="140" rx="10" fill="#fff8ec" stroke="#ffc53d" stroke-width="3"/>
+          <path d="M30 30 H150 V60 H60 V95 H160 V125 H45" fill="none" stroke="#0e9594" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="30" cy="30" r="8" fill="#ff6b5e"/>
+          <path d="M170 118 l4 9 10 1 -7 7 2 10 -9-5 -9 5 2-10 -7-7 10-1z" fill="#ffc53d"/>
+        </svg>
+        <p>Labirintos</p>
+      </div>
+      <div class="sheet">
+        <svg viewBox="0 0 200 160" role="img" aria-label="Ilustração de ligue os pontos">
+          <rect x="10" y="10" width="180" height="140" rx="10" fill="#fff8ec" stroke="#ffc53d" stroke-width="3"/>
+          <polyline points="40,120 70,60 100,95 130,45 160,120" fill="none" stroke="#ff6b5e" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/>
+          <g fill="#0e9594" font-family="sans-serif" font-size="13" font-weight="bold">
+            <circle cx="40" cy="120" r="5"/><text x="30" y="142">1</text>
+            <circle cx="70" cy="60" r="5"/><text x="62" y="50">2</text>
+            <circle cx="100" cy="95" r="5"/><text x="94" y="85">3</text>
+            <circle cx="130" cy="45" r="5"/><text x="124" y="35">4</text>
+            <circle cx="160" cy="120" r="5"/><text x="154" y="142">5</text>
+          </g>
+        </svg>
+        <p>Ligue os pontos</p>
+      </div>
+      <div class="sheet">
+        <svg viewBox="0 0 200 160" role="img" aria-label="Ilustração de colorir por código">
+          <rect x="10" y="10" width="180" height="140" rx="10" fill="#fff8ec" stroke="#ffc53d" stroke-width="3"/>
+          <circle cx="70" cy="62" r="26" fill="#ffc53d"/>
+          <circle cx="130" cy="62" r="26" fill="#e6f4f4" stroke="#0e9594" stroke-width="2.5" stroke-dasharray="5 5"/>
+          <rect x="48" y="104" width="44" height="30" rx="6" fill="#ff6b5e"/>
+          <rect x="108" y="104" width="44" height="30" rx="6" fill="#ffffff" stroke="#0e9594" stroke-width="2.5" stroke-dasharray="5 5"/>
+          <g font-family="sans-serif" font-size="14" font-weight="bold" fill="#263238">
+            <text x="65" y="68">1</text><text x="125" y="68">2</text>
+            <text x="65" y="124" fill="#fff">3</text><text x="125" y="124">2</text>
+          </g>
+        </svg>
+        <p>Colorir por código</p>
+      </div>
+    </div>
+    <p class="caption">Prévias ilustrativas do estilo das atividades (ilustrações próprias, sem personagens de terceiros).</p>
+  </section>
+
+  <section>
+    <h2>O que vem no kit</h2>
+    <p class="lead">São <strong>120 atividades + 40 bônus</strong> variadas para a criança não enjoar — uma folha nova para cada momento do dia.</p>
+    <div class="grid">
+      <div class="tile"><div class="ic" style="background:#ffe9e6"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#e04a3e" stroke-width="2.2" stroke-linecap="round"><path d="M4 4h12v6H9v5h11v5"/></svg></div><b>Labirintos</b><span>ache o caminho</span></div>
+      <div class="tile"><div class="ic" style="background:#fff3d6"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d99a00" stroke-width="2.2" stroke-linecap="round"><circle cx="5" cy="19" r="2" fill="#d99a00"/><circle cx="12" cy="7" r="2" fill="#d99a00"/><circle cx="19" cy="16" r="2" fill="#d99a00"/><path d="M6.5 17.5 10.5 9M13.8 8.5l3.5 5.5" stroke-dasharray="3 3"/></svg></div><b>Ligue os pontos</b><span>descubra o desenho</span></div>
+      <div class="tile"><div class="ic" style="background:#e6f4f4"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0b7473" stroke-width="2.2" stroke-linecap="round"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5 20 20"/></svg></div><b>Encontre as diferenças</b><span>olho vivo!</span></div>
+      <div class="tile"><div class="ic" style="background:#ffe9e6"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#e04a3e" stroke-width="2.2" stroke-linecap="round"><path d="M5 5h14M5 12h14M5 19h9"/></svg></div><b>Caça-palavras</b><span>palavras escondidas</span></div>
+      <div class="tile"><div class="ic" style="background:#fff3d6"><svg width="26" height="26" viewBox="0 0 24 24" fill="#d99a00"><circle cx="5" cy="12" r="3"/><rect x="10" y="9" width="6" height="6" rx="1"/><circle cx="20" cy="12" r="3" fill="none" stroke="#d99a00" stroke-width="2"/></svg></div><b>Padrões e sequências</b><span>o que vem depois?</span></div>
+      <div class="tile"><div class="ic" style="background:#e6f4f4"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0b7473" stroke-width="2.2" stroke-linecap="round"><path d="M4 18c4-10 6-12 8-12s4 6 8 6" stroke-dasharray="3.5 3.5"/></svg></div><b>Tracejado</b><span>treino do lápis</span></div>
+      <div class="tile"><div class="ic" style="background:#ffe9e6"><svg width="26" height="26" viewBox="0 0 24 24"><circle cx="8" cy="9" r="4.5" fill="#ff6b5e"/><circle cx="16.5" cy="9" r="4.5" fill="#ffc53d"/><circle cx="12" cy="16.5" r="4.5" fill="#0e9594"/></svg></div><b>Colorir por código</b><span>número vira cor</span></div>
+      <div class="tile"><div class="ic" style="background:#fff3d6"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d99a00" stroke-width="2.2" stroke-linecap="round"><path d="M12 3l2.4 5.3L20 9l-4 4 1 5.7-5-2.8-5 2.8L8 13 4 9l5.6-.7z"/></svg></div><b>Atenção e memória</b><span>observe e lembre</span></div>
+    </div>
+
+    <div class="ages">
+      <div class="age a1"><b>4–5 anos</b><span>tracejado, cores e primeiros labirintos</span></div>
+      <div class="age a2"><b>6 anos</b><span>pontos, padrões e diferenças</span></div>
+      <div class="age a3"><b>7–8 anos</b><span>caça-palavras e desafios de atenção</span></div>
+    </div>
+    <div class="extras">
+      <div class="extra"><b>Gabarito completo</b><p>As respostas de todas as atividades, para você conferir rapidinho sem quebrar a cabeça.</p></div>
+      <div class="extra"><b>Bônus 1: +40 colorir por código</b><p>40 páginas extras do tipo que as crianças mais amam: cada número vira uma cor e o desenho aparece.</p></div>
+      <div class="extra"><b>Bônus 2: Calendário de férias de 30 dias</b><p>Uma atividade por dia já organizada por idade — você não precisa pensar no que imprimir.</p></div>
+      <div class="extra"><b>Certificado de conclusão</b><p>Para imprimir, escrever o nome da criança e comemorar quando ela terminar o kit.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Para quem é</h2>
+    <div class="who">
+      <ul>
+        <li>Crianças de <strong>4 a 8 anos</strong> em férias escolares, recesso ou fim de semana.</li>
+        <li>Mães que querem uma <strong>opção pronta</strong> para tirar a criança da tela sem precisar inventar brincadeira toda hora.</li>
+        <li>Viagens, dias de chuva, sala de espera e aqueles momentos em que você precisa de <strong>um respiro</strong>.</li>
+        <li>Famílias com <strong>irmãos de idades diferentes</strong>: cada um imprime as folhas da sua faixa etária.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Como funciona</h2>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><b>Você compra</b><p>Pagamento único de R$ 19,90. <em>(Checkout em breve — página em rascunho.)</em></p></div>
+      <div class="step"><div class="n">2</div><b>Recebe o PDF</b><p>Entrega digital imediata após a confirmação do pagamento, direto no seu e-mail.</p></div>
+      <div class="step"><div class="n">3</div><b>Imprime em casa</b><p>Quantas vezes quiser, em qualquer impressora doméstica — colorida ou preto e branco.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Por que as mães gostam</h2>
+    <div class="benefits">
+      <div class="benefit"><b>Tempo longe das telas</b><p>Uma atividade pronta e divertida para ocupar as férias sem celular nem tablet.</p></div>
+      <div class="benefit"><b>Atenção brincando</b><p>Labirintos, diferenças e memória praticam concentração de um jeito leve, no ritmo da criança.</p></div>
+      <div class="benefit"><b>Coordenação motora</b><p>Tracejado, ligue os pontos e colorir exercitam a mãozinha e o controle do lápis.</p></div>
+      <div class="benefit"><b>Autonomia para a criança</b><p>As folhas são pensadas para ela fazer sozinha — e você ganha um tempinho de paz.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="offer">
+      <h2>Kit Férias Sem Tela completo</h2>
+      <div class="big">R$ 19,90</div>
+      <p>Menos que um lanche para a família — e rende as férias inteiras.</p>
+      <ul>
+        <li>120 atividades em PDF, organizadas por idade (4–5, 6 e 7–8 anos)</li>
+        <li>Bônus: +40 atividades de colorir por código</li>
+        <li>Bônus: calendário de férias de 30 dias, uma atividade por dia</li>
+        <li>Gabarito completo + certificado de conclusão</li>
+        <li>Imprime quantas vezes quiser — serve para os irmãos também</li>
+        <li>Entrega digital imediata após o pagamento</li>
+      </ul>
+      <button class="cta" disabled aria-disabled="true">Quero o Kit Férias Sem Tela — R$ 19,90</button>
+      <p class="cta-note">Botão de compra — ativar após aprovação do checkout</p>
+      <div class="guarantee"><strong>Garantia de 7 dias:</strong> se você não gostar do kit, é só pedir o reembolso em até 7 dias após a compra e devolvemos o valor.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Perguntas frequentes</h2>
+    <div class="faq">
+      <details><summary>Preciso de impressora?</summary><p>Sim, o kit é um PDF para imprimir. Qualquer impressora doméstica serve, colorida ou preto e branco. Se não tiver impressora em casa, dá para imprimir numa papelaria ou gráfica rápida.</p></details>
+      <details><summary>Para qual idade é o kit?</summary><p>Para crianças de 4 a 8 anos. As atividades são organizadas em três faixas — 4–5 anos, 6 anos e 7–8 anos — para você imprimir as folhas certas para o seu filho.</p></details>
+      <details><summary>Como recebo o kit?</summary><p>É um produto digital: após a confirmação do pagamento, você recebe o PDF no seu e-mail, na hora. Nada é enviado pelo correio. <em>(Nesta página de rascunho, o checkout ainda não está ativo.)</em></p></details>
+      <details><summary>Posso imprimir mais de uma vez?</summary><p>Pode! Imprima quantas vezes quiser para uso da sua família — ótimo para refazer a atividade favorita ou para cada irmão ter a sua folha.</p></details>
+      <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia a partir da compra. Se não ficar satisfeita, peça o reembolso dentro desse prazo e devolvemos o valor pago.</p></details>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>Turma Sem Tela</strong> · Kit Férias Sem Tela — produto digital em PDF. Nenhum item físico será enviado.</p>
+    <p>Contato: [e-mail / WhatsApp a definir]</p>
+    <p>Página em rascunho para aprovação — preços e condições sujeitos a confirmação na ativação do checkout.</p>
+  </footer>
+
+</div>
+<!-- CHECKOUT: substituir os botoes .cta desativados pelo link de checkout da Cakto e remover a faixa .draft antes de anunciar -->
+</body>
+</html>
